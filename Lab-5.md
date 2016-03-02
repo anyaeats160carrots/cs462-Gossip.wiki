@@ -13,7 +13,7 @@ My propagate algorithm first sends the want request and checks if the peer alrea
 5.	Why would a UUID be better than a long random number for creating the origin ID?
 I think, there is just a better chance of achieving uniqueness and avoiding collisions since UUID libraries are designed to ensure that. Whereas with a random number collisions are unlikely but possible, especially if the same library is used.
 6.	The propagation algorithm sleeps for n seconds between each iteration. What are the trade-offs between a low and high value for n.
-With the low value the rumors get propagated fast, but 
+With the low value the rumors get propagated fast, but the situations when a peer already has the rumor the node wants to propagate happen more often, so there are more useless requests. With the high value of n rumors propagate slower.
 
 Source code: in this repository 
 
